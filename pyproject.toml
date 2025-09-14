@@ -1,0 +1,12 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "comorag"
+version = "0.1.0"
+description = "ComoRAG - Conversational Multi-modal RAG System"
+
+[project.scripts]
+start = "comorag.main_openai:main"
+start-vllm = "comorag.main_vllm:main"
